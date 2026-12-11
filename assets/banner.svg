@@ -1,114 +1,206 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400">
   <defs>
     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#2a1b4d"/>
-      <stop offset="0.55" stop-color="#6b3f8f"/>
-      <stop offset="1" stop-color="#f4a6c8"/>
+      <stop offset="0" stop-color="#07021a"/>
+      <stop offset="0.6" stop-color="#2b0a4a"/>
+      <stop offset="1" stop-color="#ff003c"/>
     </linearGradient>
-    <radialGradient id="moonGlow" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#fff6e6" stop-opacity="0.9"/>
-      <stop offset="1" stop-color="#fff6e6" stop-opacity="0"/>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fcee0a"/>
+      <stop offset="0.55" stop-color="#ff003c"/>
+      <stop offset="1" stop-color="#ff003c" stop-opacity="0"/>
     </radialGradient>
+    <linearGradient id="sunBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fcee0a"/>
+      <stop offset="1" stop-color="#ff003c"/>
+    </linearGradient>
     <radialGradient id="eye" cx="0.5" cy="0.35" r="0.7">
-      <stop offset="0" stop-color="#ff8fc7"/>
-      <stop offset="0.6" stop-color="#9b5de5"/>
-      <stop offset="1" stop-color="#3a1f6b"/>
+      <stop offset="0" stop-color="#7cf7ff"/>
+      <stop offset="0.6" stop-color="#00b3ff"/>
+      <stop offset="1" stop-color="#1a0b46"/>
     </radialGradient>
-    <path id="petal" d="M0,-9 C6,-9 9,-3 0,9 C-9,-3 -6,-9 0,-9 Z M0,-9 L-1.5,-5 L1.5,-5 Z"/>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="bigglow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000" opacity="0.18"/>
+    </pattern>
+    <clipPath id="sunClip">
+      <rect x="0" y="0" width="1200" height="122"/><rect x="0" y="128" width="1200" height="12"/>
+      <rect x="0" y="146" width="1200" height="9"/><rect x="0" y="161" width="1200" height="6"/>
+      <rect x="0" y="173" width="1200" height="4"/>
+    </clipPath>
+    <path id="petal" d="M0,-8 C5,-8 8,-3 0,8 C-8,-3 -5,-8 0,-8 Z"/>
     <style>
       .tw{animation:tw 3s ease-in-out infinite}
-      @keyframes tw{0%,100%{opacity:.25}50%{opacity:1}}
+      @keyframes tw{0%,100%{opacity:.2}50%{opacity:1}}
       .fall{animation:fall linear infinite}
-      @keyframes fall{0%{transform:translate(0,-40px) rotate(0deg);opacity:0}10%{opacity:1}100%{transform:translate(-140px,440px) rotate(540deg);opacity:.9}}
+      @keyframes fall{0%{transform:translate(0,-40px) rotate(0deg);opacity:0}10%{opacity:1}100%{transform:translate(-160px,460px) rotate(540deg);opacity:.8}}
       .bob{animation:bob 3s ease-in-out infinite}
       @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
       .blink{animation:blink 4s infinite;transform-origin:center;transform-box:fill-box}
       @keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(0.1)}}
-      .sparkle{animation:sp 2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
-      @keyframes sp{0%,100%{transform:scale(.6);opacity:.4}50%{transform:scale(1.15);opacity:1}}
+      .grid{animation:grid 1.2s linear infinite}
+      @keyframes grid{0%{transform:translateY(0)}100%{transform:translateY(20px)}}
+      .flick{animation:flick 5s infinite}
+      @keyframes flick{0%,18%,22%,60%,64%,100%{opacity:1}20%,62%{opacity:.35}}
+      .g1{animation:g1 3.5s infinite}
+      .g2{animation:g2 3.5s infinite}
+      @keyframes g1{0%,86%,100%{transform:translate(0,0);opacity:0}88%{transform:translate(-5px,-2px);opacity:.9}91%{transform:translate(4px,1px);opacity:.9}94%{opacity:0}}
+      @keyframes g2{0%,86%,100%{transform:translate(0,0);opacity:0}88%{transform:translate(5px,2px);opacity:.9}91%{transform:translate(-4px,-1px);opacity:.9}94%{opacity:0}}
+      .scanbar{animation:sb 6s linear infinite}
+      @keyframes sb{0%{transform:translateY(-40px)}100%{transform:translateY(420px)}}
+      .win{animation:win 4s steps(1) infinite}
+      @keyframes win{0%,100%{opacity:1}50%{opacity:.3}}
       .title{font-family:'Trebuchet MS','Segoe UI',Verdana,sans-serif;font-weight:800}
-      .jp{font-family:'Hiragino Maru Gothic ProN','Hiragino Sans','Yu Gothic','Noto Sans JP',sans-serif}
+      .mono{font-family:Menlo,Consolas,'Courier New',monospace}
+      .jp{font-family:'Hiragino Sans','Yu Gothic','Noto Sans JP',sans-serif;font-weight:700}
     </style>
   </defs>
 
-  <rect width="1200" height="380" fill="url(#sky)"/>
+  <rect width="1200" height="400" fill="url(#sky)"/>
 
   <!-- stars -->
   <g fill="#fff">
-    <circle class="tw" cx="80" cy="50" r="2"/>
-    <circle class="tw" cx="210" cy="110" r="1.5" style="animation-delay:.6s"/>
-    <circle class="tw" cx="340" cy="40" r="2.2" style="animation-delay:1.2s"/>
-    <circle class="tw" cx="470" cy="90" r="1.4" style="animation-delay:.3s"/>
-    <circle class="tw" cx="560" cy="30" r="1.8" style="animation-delay:1.8s"/>
-    <circle class="tw" cx="690" cy="70" r="1.5" style="animation-delay:.9s"/>
-    <circle class="tw" cx="760" cy="140" r="1.2" style="animation-delay:2.1s"/>
-    <circle class="tw" cx="120" cy="170" r="1.3" style="animation-delay:1.5s"/>
-    <circle class="tw" cx="400" cy="160" r="1.2" style="animation-delay:2.4s"/>
+    <circle class="tw" cx="60" cy="40" r="1.6"/>
+    <circle class="tw" cx="190" cy="95" r="1.2" style="animation-delay:.6s"/>
+    <circle class="tw" cx="330" cy="30" r="1.8" style="animation-delay:1.2s"/>
+    <circle class="tw" cx="520" cy="70" r="1.3" style="animation-delay:.3s"/>
+    <circle class="tw" cx="640" cy="25" r="1.6" style="animation-delay:1.8s"/>
+    <circle class="tw" cx="1010" cy="40" r="1.4" style="animation-delay:.9s"/>
+    <circle class="tw" cx="1150" cy="90" r="1.2" style="animation-delay:2.1s"/>
   </g>
 
-  <!-- moon -->
-  <circle cx="1080" cy="80" r="110" fill="url(#moonGlow)"/>
-  <circle cx="1080" cy="80" r="46" fill="#fff3dc"/>
-  <circle cx="1098" cy="70" r="40" fill="#5b3a85" opacity="0.18"/>
+  <!-- synth sun -->
+  <circle cx="760" cy="190" r="150" fill="url(#sun)" opacity="0.45"/>
+  <circle cx="760" cy="190" r="95" fill="url(#sunBody)" clip-path="url(#sunClip)" transform="translate(0,0)"/>
 
-  <!-- hills -->
-  <path d="M0,330 C200,290 380,320 560,300 C760,278 960,320 1200,292 L1200,380 L0,380 Z" fill="#ffc6dd" opacity="0.55"/>
-  <path d="M0,355 C250,330 520,360 760,340 C960,325 1080,350 1200,338 L1200,380 L0,380 Z" fill="#ffe0ec"/>
+  <!-- city skyline -->
+  <g fill="#120526">
+    <rect x="0" y="210" width="60" height="100"/>
+    <rect x="55" y="170" width="45" height="140"/>
+    <rect x="100" y="225" width="70" height="85"/>
+    <rect x="170" y="150" width="40" height="160"/>
+    <rect x="205" y="200" width="60" height="110"/>
+    <rect x="540" y="215" width="55" height="95"/>
+    <rect x="590" y="180" width="40" height="130"/>
+    <rect x="910" y="190" width="50" height="120"/>
+    <rect x="955" y="140" width="45" height="170"/>
+    <rect x="1000" y="205" width="70" height="105"/>
+    <rect x="1065" y="160" width="50" height="150"/>
+    <rect x="1110" y="215" width="90" height="95"/>
+  </g>
+  <!-- lit windows -->
+  <g fill="#00f0ff" opacity="0.85">
+    <rect class="win" x="65" y="185" width="6" height="4"/><rect x="80" y="200" width="6" height="4"/>
+    <rect x="65" y="230" width="6" height="4"/><rect class="win" x="180" y="170" width="6" height="4" style="animation-delay:1s"/>
+    <rect x="192" y="200" width="6" height="4"/><rect x="180" y="250" width="6" height="4"/>
+    <rect class="win" x="965" y="160" width="6" height="4" style="animation-delay:2s"/><rect x="980" y="190" width="6" height="4"/>
+    <rect x="1075" y="180" width="6" height="4"/><rect class="win" x="1090" y="215" width="6" height="4" style="animation-delay:.5s"/>
+    <rect x="600" y="200" width="6" height="4"/>
+  </g>
+  <g fill="#fcee0a" opacity="0.85">
+    <rect x="85" y="215" width="6" height="4"/><rect class="win" x="120" y="245" width="6" height="4" style="animation-delay:1.5s"/>
+    <rect x="220" y="225" width="6" height="4"/><rect x="1015" y="230" width="6" height="4"/>
+    <rect class="win" x="1130" y="240" width="6" height="4" style="animation-delay:3s"/><rect x="935" y="215" width="6" height="4"/>
+    <rect x="555" y="240" width="6" height="4"/>
+  </g>
+
+  <!-- neon signs -->
+  <g filter="url(#glow)" class="flick">
+    <text x="1074" y="152" class="jp" font-size="15" fill="#fcee0a">ネオン</text>
+  </g>
+  <g filter="url(#glow)">
+    <rect x="955" y="126" width="45" height="10" rx="2" fill="none" stroke="#00f0ff" stroke-width="1.5"/>
+  </g>
+
+  <!-- neon grid floor -->
+  <rect x="0" y="310" width="1200" height="90" fill="#0b0220"/>
+  <g stroke="#ff003c" stroke-width="1.4" opacity="0.75" filter="url(#glow)">
+    <line x1="0" y1="310" x2="1200" y2="310" stroke="#00f0ff" stroke-width="2"/>
+    <g class="grid">
+      <line x1="0" y1="310" x2="1200" y2="310"/><line x1="0" y1="330" x2="1200" y2="330"/>
+      <line x1="0" y1="350" x2="1200" y2="350"/><line x1="0" y1="370" x2="1200" y2="370"/>
+      <line x1="0" y1="390" x2="1200" y2="390"/>
+    </g>
+    <line x1="600" y1="310" x2="600" y2="400"/>
+    <line x1="520" y1="310" x2="360" y2="400"/><line x1="680" y1="310" x2="840" y2="400"/>
+    <line x1="440" y1="310" x2="120" y2="400"/><line x1="760" y1="310" x2="1080" y2="400"/>
+    <line x1="360" y1="310" x2="-120" y2="400"/><line x1="840" y1="310" x2="1320" y2="400"/>
+    <line x1="280" y1="310" x2="-360" y2="400"/><line x1="920" y1="310" x2="1560" y2="400"/>
+  </g>
 
   <!-- text -->
-  <text x="70" y="150" class="jp" font-size="26" fill="#ffd6ea">こんにちは！ ようこそ ✿</text>
-  <text x="68" y="215" class="title" font-size="64" fill="#ffffff">Mostafa<tspan fill="#ff9ccf"> · 0xmosta</tspan></text>
-  <text x="72" y="258" class="title" font-size="24" fill="#f3e8ff">Freelance software developer  ⋆｡˚ building cute &amp; useful things</text>
-  <text x="72" y="292" class="jp" font-size="18" fill="#ffe3f1" opacity="0.9">フリーランス開発者</text>
+  <path d="M56,98 H470 L486,114 V140 H56 Z" fill="#fcee0a"/>
+  <text x="70" y="126" class="mono" font-size="16" font-weight="700" fill="#07021a">&gt; SYS.BOOT // こんにちは、ようこそ_</text>
+  <g>
+    <text x="68" y="210" class="title g1" font-size="64" fill="#00f0ff" opacity="0">Mostafa · 0xmosta</text>
+    <text x="68" y="210" class="title g2" font-size="64" fill="#ff003c" opacity="0">Mostafa · 0xmosta</text>
+    <text x="68" y="210" class="title" font-size="64" fill="#fcee0a" filter="url(#glow)">Mostafa<tspan fill="#00f0ff"> · 0xmosta</tspan></text>
+  </g>
+  <path d="M70,228 H392 L406,242 V262 H70 Z" fill="#ff003c" opacity="0.18" stroke="#ff003c" stroke-width="1.5"/>
+  <text x="84" y="251" class="mono" font-size="17" fill="#fcee0a">FREELANCE_DEV.exe ▸ ONLINE</text>
+  <text x="72" y="292" class="jp" font-size="18" fill="#00f0ff" opacity="0.9">フリーランス開発者 ・ ナイトシティ</text>
+  <g class="mono" font-size="11" fill="#fcee0a" opacity="0.55">
+    <text x="490" y="232">1C BD 55 E9</text><text x="490" y="248">7A FF 1C BD</text><text x="490" y="264" class="flick">E9 55 7A 1C</text>
+  </g>
 
-  <!-- mascot -->
-  <g transform="translate(900,215)">
+  <!-- mascot (cyber kitty) -->
+  <g transform="translate(1040,215) scale(0.72)">
     <g class="bob">
-      <ellipse cx="0" cy="118" rx="70" ry="10" fill="#6b3f8f" opacity="0.25"/>
-      <!-- ears -->
-      <path d="M-62,-30 L-48,-92 L-12,-52 Z" fill="#fff" stroke="#e7c6ff" stroke-width="3"/>
-      <path d="M62,-30 L48,-92 L12,-52 Z" fill="#fff" stroke="#e7c6ff" stroke-width="3"/>
-      <path d="M-50,-44 L-46,-78 L-26,-54 Z" fill="#ffb3d6"/>
-      <path d="M50,-44 L46,-78 L26,-54 Z" fill="#ffb3d6"/>
-      <!-- body -->
-      <path d="M-78,20 C-80,-60 80,-60 78,20 C78,80 52,104 0,104 C-52,104 -78,80 -78,20 Z" fill="#ffffff" stroke="#e7c6ff" stroke-width="3"/>
-      <!-- eyes -->
+      <ellipse cx="0" cy="118" rx="70" ry="10" fill="#ff003c" opacity="0.35"/>
+      <path d="M-62,-30 L-48,-92 L-12,-52 Z" fill="#f6f2ff" stroke="#fcee0a" stroke-width="3" filter="url(#glow)"/>
+      <path d="M62,-30 L48,-92 L12,-52 Z" fill="#f6f2ff" stroke="#fcee0a" stroke-width="3" filter="url(#glow)"/>
+      <path d="M-50,-44 L-46,-78 L-26,-54 Z" fill="#00f0ff"/>
+      <path d="M50,-44 L46,-78 L26,-54 Z" fill="#00f0ff"/>
+      <path d="M-78,20 C-80,-60 80,-60 78,20 C78,80 52,104 0,104 C-52,104 -78,80 -78,20 Z" fill="#f6f2ff" stroke="#fcee0a" stroke-width="3" filter="url(#glow)"/>
+      <!-- visor -->
+      <rect x="-66" y="-16" width="132" height="48" rx="22" fill="#14062e" stroke="#00f0ff" stroke-width="3" filter="url(#glow)"/>
       <g class="blink">
-        <ellipse cx="-30" cy="8" rx="17" ry="22" fill="url(#eye)"/>
-        <ellipse cx="30" cy="8" rx="17" ry="22" fill="url(#eye)"/>
-        <circle cx="-36" cy="-2" r="6.5" fill="#fff"/>
-        <circle cx="24" cy="-2" r="6.5" fill="#fff"/>
-        <circle cx="-24" cy="18" r="3" fill="#fff" opacity="0.85"/>
-        <circle cx="36" cy="18" r="3" fill="#fff" opacity="0.85"/>
+        <ellipse cx="-30" cy="8" rx="15" ry="18" fill="url(#eye)"/>
+        <ellipse cx="30" cy="8" rx="15" ry="18" fill="url(#eye)"/>
+        <circle cx="-35" cy="0" r="5.5" fill="#fff"/>
+        <circle cx="25" cy="0" r="5.5" fill="#fff"/>
       </g>
-      <!-- blush & mouth -->
-      <ellipse cx="-52" cy="36" rx="12" ry="6" fill="#ff9ccf" opacity="0.6"/>
-      <ellipse cx="52" cy="36" rx="12" ry="6" fill="#ff9ccf" opacity="0.6"/>
-      <path d="M-8,34 Q-4,40 0,34 Q4,40 8,34" fill="none" stroke="#7a4a9e" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="-60" y1="-4" x2="60" y2="-4" stroke="#00f0ff" stroke-width="1" opacity="0.5"/>
+      <ellipse cx="-52" cy="46" rx="12" ry="6" fill="#fcee0a" opacity="0.6"/>
+      <ellipse cx="52" cy="46" rx="12" ry="6" fill="#fcee0a" opacity="0.6"/>
+      <path d="M-8,46 Q-4,52 0,46 Q4,52 8,46" fill="none" stroke="#7a2a9e" stroke-width="2.5" stroke-linecap="round"/>
+      <!-- antenna -->
+      <line x1="70" y1="-10" x2="92" y2="-48" stroke="#fcee0a" stroke-width="3"/>
+      <circle cx="94" cy="-52" r="6" fill="#00f0ff" filter="url(#glow)" class="tw"/>
       <!-- laptop -->
-      <rect x="-46" y="58" width="92" height="56" rx="7" fill="#3a2563"/>
-      <rect x="-40" y="64" width="80" height="44" rx="4" fill="#1e1236"/>
-      <text x="0" y="92" text-anchor="middle" font-family="Menlo,Consolas,monospace" font-size="15" fill="#ff9ccf">&lt;/&gt;</text>
-      <rect x="-58" y="112" width="116" height="9" rx="4" fill="#4b3178"/>
+      <rect x="-46" y="62" width="92" height="52" rx="7" fill="#2a0b4d" stroke="#ff003c" stroke-width="2"/>
+      <rect x="-40" y="68" width="80" height="40" rx="4" fill="#07021a"/>
+      <text x="0" y="94" text-anchor="middle" class="mono" font-size="15" fill="#00f0ff" filter="url(#glow)">&lt;/&gt;</text>
+      <rect x="-58" y="112" width="116" height="9" rx="4" fill="#3a1470"/>
     </g>
-    <path class="sparkle" d="M-120,-70 l5,13 l13,5 l-13,5 l-5,13 l-5,-13 l-13,-5 l13,-5 Z" fill="#fff6b3"/>
-    <path class="sparkle" style="animation-delay:.8s" d="M118,-40 l4,10 l10,4 l-10,4 l-4,10 l-4,-10 l-10,-4 l10,-4 Z" fill="#ffd6ea"/>
   </g>
 
-  <!-- falling sakura petals -->
-  <g fill="#ffc2dc">
-    <use href="#petal" x="120" y="0" class="fall" style="animation-duration:9s"/>
-    <use href="#petal" x="300" y="0" class="fall" style="animation-duration:11s;animation-delay:2s"/>
-    <use href="#petal" x="480" y="0" class="fall" style="animation-duration:8s;animation-delay:4s"/>
-    <use href="#petal" x="640" y="0" class="fall" style="animation-duration:10s;animation-delay:1s"/>
-    <use href="#petal" x="780" y="0" class="fall" style="animation-duration:12s;animation-delay:3s"/>
-    <use href="#petal" x="960" y="0" class="fall" style="animation-duration:9.5s;animation-delay:5s"/>
-    <use href="#petal" x="1120" y="0" class="fall" style="animation-duration:10.5s;animation-delay:.5s"/>
-    <use href="#petal" x="1240" y="0" class="fall" style="animation-duration:11.5s;animation-delay:6s"/>
+  <!-- petals, neon tinted -->
+  <g fill="#fcee0a" opacity="0.85">
+    <use href="#petal" x="140" y="0" class="fall" style="animation-duration:9s"/>
+    <use href="#petal" x="420" y="0" class="fall" style="animation-duration:11s;animation-delay:2s"/>
+    <use href="#petal" x="700" y="0" class="fall" style="animation-duration:8s;animation-delay:4s"/>
+    <use href="#petal" x="900" y="0" class="fall" style="animation-duration:10s;animation-delay:1s"/>
+    <use href="#petal" x="1180" y="0" class="fall" style="animation-duration:12s;animation-delay:3s"/>
   </g>
-  <g fill="#ffe3ef">
-    <use href="#petal" x="220" y="0" class="fall" style="animation-duration:13s;animation-delay:7s"/>
-    <use href="#petal" x="560" y="0" class="fall" style="animation-duration:12.5s;animation-delay:3.5s"/>
-    <use href="#petal" x="860" y="0" class="fall" style="animation-duration:14s;animation-delay:1.5s"/>
+  <g fill="#7cf7ff" opacity="0.7">
+    <use href="#petal" x="300" y="0" class="fall" style="animation-duration:13s;animation-delay:5s"/>
+    <use href="#petal" x="1040" y="0" class="fall" style="animation-duration:12.5s;animation-delay:6s"/>
+  </g>
+
+  <!-- CRT overlay -->
+  <rect width="1200" height="400" fill="url(#scan)"/>
+  <rect class="scanbar" x="0" y="0" width="1200" height="30" fill="#00f0ff" opacity="0.05"/>
+  <rect x="2" y="2" width="1196" height="396" fill="none" stroke="#ff003c" stroke-width="2" opacity="0.6"/>
+  <g stroke="#00f0ff" stroke-width="3" fill="none" filter="url(#glow)">
+    <path d="M14,40 V14 H40"/><path d="M1186,40 V14 H1160"/>
+    <path d="M14,360 V386 H40"/><path d="M1186,360 V386 H1160"/>
   </g>
 </svg>
