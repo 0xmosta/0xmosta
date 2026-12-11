@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260"><defs>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#000" opacity="0.22"/></pattern>
+  <filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <style>.blink{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}
+  .grow{animation:g 1.2s ease-out both;transform-box:fill-box;transform-origin:bottom}@keyframes g{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+  .ring{animation:r 1.6s ease-out both}@keyframes r{from{stroke-dashoffset:389.55748904513433}}</style>
+</defs>
+  <path d="M2,2 H1174 L1198,26 V258 H26 L2,234 Z" fill="#0b0b14" stroke="#ff003c" stroke-width="2"/>
+  <g stroke="#00f0ff" stroke-width="3" fill="none" filter="url(#glow)"><path d="M12,40 V12 H40"/><path d="M1188,220 V248 H1160"/></g>
+  <path d="M40,30 H330 L346,46 H40 Z" fill="#fcee0a"/>
+  <text x="52" y="43" font-family="'Share Tech Mono',Menlo,Consolas,'Courier New',monospace" font-size="13" font-weight="700" fill="#0b0b14">// SYS.STATS ▸ 0XMOSTA</text>
+  
+    <text x="60" y="90" font-family="'Share Tech Mono',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#8a8fa8">TOTAL_CONTRIBUTIONS</text>
+    <text x="60" y="130" font-family="'Share Tech Mono',Menlo,Consolas,'Courier New',monospace" font-size="38" font-weight="700" fill="#fcee0a" filter="url(#glow)">4,104</text>
+  
+    <text x="60" y="170" font-family="'Share Tech Mono',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#8a8fa8">LAST_365_DAYS</text>
+    <text x="60" y="210" font-family="'Share Tech Mono',Menlo,Consolas,'Courier New',monospace" font-size="38" font-weight="700" fill="#00f0ff" filter="url(#glow)">3,727</text>
+  
+    <text x="330" y="90" font-family="'Share Tech Mono',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#8a8fa8">PULL_REQUESTS / YR</text>
+    <text x="330" y="130" font-family="'Share Tech Mono',Menlo,Consolas,'Courier New',monospace" font-size="38" font-weight="700" fill="#00f0ff" filter="url(#glow)">11</text>
+  
+    <text x="330" y="170" font-family="'Share Tech Mono',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#8a8fa8">BUSIEST_DAY</text>
+    <text x="330" y="210" font-family="'Share Tech Mono',Menlo,Consolas,'Courier New',monospace" font-size="38" font-weight="700" fill="#fcee0a" filter="url(#glow)">266</text>
+  
+    <text x="600" y="90" font-family="'Share Tech Mono',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#8a8fa8">LONGEST_STREAK</text>
+    <text x="600" y="130" font-family="'Share Tech Mono',Menlo,Consolas,'Courier New',monospace" font-size="38" font-weight="700" fill="#fcee0a" filter="url(#glow)">44d</text>
+  
+    <text x="600" y="170" font-family="'Share Tech Mono',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#8a8fa8">ON_GITHUB</text>
+    <text x="600" y="210" font-family="'Share Tech Mono',Menlo,Consolas,'Courier New',monospace" font-size="38" font-weight="700" fill="#ff003c" filter="url(#glow)">11y</text>
+  <line x1="860" y1="60" x2="860" y2="220" stroke="#ff003c" stroke-width="1" opacity="0.6"/>
+  <g transform="translate(1010,140)">
+    <circle r="62" fill="none" stroke="#2a1020" stroke-width="10"/>
+    <circle r="62" fill="none" stroke="#fcee0a" stroke-width="10" stroke-linecap="butt" class="ring"
+      stroke-dasharray="389.55748904513433" stroke-dashoffset="0" transform="rotate(-90)" filter="url(#glow)"/>
+    <text y="12" text-anchor="middle" font-family="'Share Tech Mono',Menlo,Consolas,'Courier New',monospace" font-size="40" font-weight="700" fill="#00f0ff" filter="url(#glow)">44</text>
+    <text y="-92" text-anchor="middle" font-family="'Share Tech Mono',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#ff003c">CURRENT_STREAK<tspan class="blink">_</tspan></text>
+    <text y="40" text-anchor="middle" font-family="'Share Tech Mono',Menlo,Consolas,'Courier New',monospace" font-size="12" fill="#8a8fa8">DAYS</text>
+  </g>
+  <rect width="1200" height="260" fill="url(#scan)"/>
+</svg>
