@@ -32,11 +32,6 @@ status: ONLINE // open to new freelance gigs
   <img src="https://skillicons.dev/icons?i=ts,js,go,rust,python,react,nextjs,angular,nodejs,tailwind,postgres,docker,git,linux&perline=7&theme=dark" alt="tech stack" />
 </p>
 
-## ▚ `// PUBLIC.GIGS`
-
-- ⚡ [**cardano-multisig**](https://github.com/0xmosta/cardano-multisig)
-- ⚡ [**dis-snapshot**](https://github.com/0xmosta/dis-snapshot)
-
 ## ▚ `// SYS.STATS`
 
 <p align="center">
