@@ -14,7 +14,7 @@
     <text x="60" y="130" font-family="'Share Tech Mono',Menlo,Consolas,'Courier New',monospace" font-size="38" font-weight="700" fill="#fcee0a" filter="url(#glow)">4,104</text>
   
     <text x="60" y="170" font-family="'Share Tech Mono',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#8a8fa8">LAST_365_DAYS</text>
-    <text x="60" y="210" font-family="'Share Tech Mono',Menlo,Consolas,'Courier New',monospace" font-size="38" font-weight="700" fill="#00f0ff" filter="url(#glow)">3,727</text>
+    <text x="60" y="210" font-family="'Share Tech Mono',Menlo,Consolas,'Courier New',monospace" font-size="38" font-weight="700" fill="#00f0ff" filter="url(#glow)">3,728</text>
   
     <text x="330" y="90" font-family="'Share Tech Mono',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#8a8fa8">PULL_REQUESTS / YR</text>
     <text x="330" y="130" font-family="'Share Tech Mono',Menlo,Consolas,'Courier New',monospace" font-size="38" font-weight="700" fill="#00f0ff" filter="url(#glow)">11</text>
@@ -30,7 +30,7 @@
   <line x1="860" y1="60" x2="860" y2="220" stroke="#ff003c" stroke-width="1" opacity="0.6"/>
   <g transform="translate(1010,140)">
     <circle r="62" fill="none" stroke="#2a1020" stroke-width="10"/>
-    <circle r="62" fill="none" stroke="#fcee0a" stroke-width="10" stroke-linecap="butt" class="ring"
+    <circle r="62" fill="none" stroke="#fcee0a" stroke-width="10" stroke-linecap="butt"
       stroke-dasharray="389.55748904513433" stroke-dashoffset="0" transform="rotate(-90)" filter="url(#glow)"/>
     <text y="12" text-anchor="middle" font-family="'Share Tech Mono',Menlo,Consolas,'Courier New',monospace" font-size="40" font-weight="700" fill="#00f0ff" filter="url(#glow)">44</text>
     <text y="-92" text-anchor="middle" font-family="'Share Tech Mono',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#ff003c">CURRENT_STREAK<tspan class="blink">_</tspan></text>
