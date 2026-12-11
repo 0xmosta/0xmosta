@@ -86,11 +86,11 @@
   <!-- hazard strip on plate -->
   <rect x="40" y="70" width="18" height="230" fill="url(#hazard)"/>
 
-  <text x="78" y="106" class="mono" font-size="15" fill="#0b0b14">// USER_ID: 0XMOSTA  ▸  STATUS: <tspan fill="#ff003c">ONLINE</tspan></text>
+  <text x="78" y="106" class="mono" font-size="15" fill="#0b0b14">// FREELANCE NODE  ▸  STATUS: <tspan fill="#ff003c">ONLINE</tspan></text>
   <!-- glitch title -->
-  <text x="76" y="190" class="title g1" font-size="76" fill="#00f0ff" opacity="0">MOSTAFA</text>
-  <text x="76" y="190" class="title g2" font-size="76" fill="#ff003c" opacity="0">MOSTAFA</text>
-  <text x="76" y="190" class="title" font-size="76" fill="#0b0b14">MOSTAFA</text>
+  <text x="76" y="190" class="title g1" font-size="76" fill="#00f0ff" opacity="0">0XMOSTA</text>
+  <text x="76" y="190" class="title g2" font-size="76" fill="#ff003c" opacity="0">0XMOSTA</text>
+  <text x="76" y="190" class="title" font-size="76" fill="#0b0b14">0XMOSTA</text>
   <!-- glitch slice -->
   <rect class="slice" x="70" y="150" width="380" height="10" fill="#fcee0a" opacity="0"/>
   <rect class="slice" x="120" y="168" width="300" height="6" fill="#00f0ff" opacity="0"/>

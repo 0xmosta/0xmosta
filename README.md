@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="MOSTAFA // 0xmosta" />
+<img src="./assets/banner.svg" width="100%" alt="0xmosta" />
 
 <a href="https://github.com/0xmosta">
   <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=20&duration=3000&pause=800&color=FCEE0A&center=true&vCenter=true&width=560&lines=%3E+Building+products+end+to+end_;%3E+Cardano+%26+Web3+tooling_;%3E+AI+agents+%26+developer+tools_;%3E+Open+to+freelance+gigs_" alt="Typing SVG" />
@@ -18,7 +18,6 @@
 ## ▚ `// USER.PROFILE`
 
 ```yaml
-name: Mostafa
 handle: 0xmosta
 class: Freelance software developer
 current_job: building my own products (mostly private repos)
