@@ -95,7 +95,7 @@ const overlay = (w, h) => `<rect width="${w}" height="${h}" fill="url(#scan)"/>`
   <line x1="860" y1="60" x2="860" y2="220" stroke="${C.r}" stroke-width="1" opacity="0.6"/>
   <g transform="translate(1010,140)">
     <circle r="${R}" fill="none" stroke="#2a1020" stroke-width="10"/>
-    <circle r="${R}" fill="none" stroke="${C.y}" stroke-width="10" stroke-linecap="butt" class="ring"
+    <circle r="${R}" fill="none" stroke="${C.y}" stroke-width="10" stroke-linecap="butt"
       stroke-dasharray="${circ}" stroke-dashoffset="${circ * (1 - pct)}" transform="rotate(-90)" filter="url(#glow)"/>
     <text y="12" text-anchor="middle" ${font} font-size="40" font-weight="700" fill="${C.c}" filter="url(#glow)">${current}</text>
     <text y="-92" text-anchor="middle" ${font} font-size="14" fill="${C.r}">CURRENT_STREAK<tspan class="blink">_</tspan></text>
@@ -116,7 +116,7 @@ const overlay = (w, h) => `<rect width="${w}" height="${h}" fill="url(#scan)"/>`
   const bars = weeks.map((v, i) => {
     const h = Math.max(2, (v / max) * hmax);
     const color = v === max ? C.r : v > max * 0.5 ? C.y : C.c;
-    return `<rect class="grow" style="animation-delay:${(i * 0.015).toFixed(3)}s" x="${(x0 + i * bw + 1).toFixed(1)}" y="${(yb - h).toFixed(1)}" width="${(bw - 3).toFixed(1)}" height="${h.toFixed(1)}" fill="${color}" opacity="${v ? 0.95 : 0.3}"/>`;
+    return `<rect x="${(x0 + i * bw + 1).toFixed(1)}" y="${(yb - h).toFixed(1)}" width="${(bw - 3).toFixed(1)}" height="${h.toFixed(1)}" fill="${color}" opacity="${v ? 0.95 : 0.3}"/>`;
   }).join("");
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">${defs}
   ${frame(W, H)}
