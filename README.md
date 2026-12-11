@@ -35,16 +35,11 @@ status: ONLINE // open to new freelance gigs
 ## ▚ `// SYS.STATS`
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=0xmosta&theme=radical" width="100%" />
+  <img src="./assets/stats.svg" width="100%" alt="stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=0xmosta&theme=radical" height="165" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=0xmosta&theme=radical" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=0xmosta&hide_border=true&background=0D0221&ring=FCEE0A&fire=FF003C&currStreakNum=00F0FF&sideNums=FCEE0A&currStreakLabel=FCEE0A&sideLabels=00F0FF&dates=8A8FA8&stroke=FF003C" />
+  <img src="./assets/activity.svg" width="100%" alt="activity" />
 </p>
 
 <div align="center">
