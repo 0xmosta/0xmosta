@@ -3,7 +3,7 @@
 <img src="./assets/banner.svg" width="100%" alt="Mostafa · 0xmosta" />
 
 <a href="https://github.com/0xmosta">
-  <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=20&duration=3000&pause=800&color=FCEE0A&center=true&vCenter=true&width=560&lines=%E2%9C%BF+Building+products+end+to+end+%E2%9C%BF;%E2%8B%86+Cardano+%26+Web3+tooling+%E2%8B%86;%E2%99%A1+AI+agents+%26+developer+tools+%E2%99%A1;%EF%BD%A1%E2%9C%A7+Open+to+freelance+projects+%E2%9C%A7%EF%BD%A1" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=20&duration=3000&pause=800&color=FCEE0A&center=true&vCenter=true&width=560&lines=%3E+Building+products+end+to+end_;%3E+Cardano+%26+Web3+tooling_;%3E+AI+agents+%26+developer+tools_;%3E+Open+to+freelance+gigs_" alt="Typing SVG" />
 </a>
 
 <br/>
