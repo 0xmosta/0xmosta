@@ -29,39 +29,24 @@
   <img src="https://skillicons.dev/icons?i=ts,js,go,rust,python,react,nextjs,angular,nodejs,tailwind,postgres,docker,git,linux&perline=14" alt="tech stack" />
 </p>
 
-### 📌 Featured projects
+### 📌 Public projects
 
-<p align="center">
-  <a href="https://github.com/0xmosta/cardano-multisig">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=0xmosta&repo=cardano-multisig&theme=tokyonight&hide_border=true" />
-  </a>
-  <a href="https://github.com/0xmosta/t3-openbot-bridge">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=0xmosta&repo=t3-openbot-bridge&theme=tokyonight&hide_border=true" />
-  </a>
-  <a href="https://github.com/0xmosta/dis-snapshot">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=0xmosta&repo=dis-snapshot&theme=tokyonight&hide_border=true" />
-  </a>
-</p>
+- [**cardano-multisig**](https://github.com/0xmosta/cardano-multisig)
+- [**dis-snapshot**](https://github.com/0xmosta/dis-snapshot)
 
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=0xmosta&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xmosta&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=0xmosta&theme=tokyonight" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=0xmosta&theme=tokyonight" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=0xmosta&theme=tokyonight" height="165" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=0xmosta&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=0xmosta&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-</p>
-
-### 🏆 Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=0xmosta&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" />
 </p>
 
 <div align="center">
