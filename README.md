@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Mostafa · 0xmosta" />
+<img src="./assets/banner.svg" width="100%" alt="MOSTAFA // 0xmosta" />
 
 <a href="https://github.com/0xmosta">
   <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=20&duration=3000&pause=800&color=FCEE0A&center=true&vCenter=true&width=560&lines=%3E+Building+products+end+to+end_;%3E+Cardano+%26+Web3+tooling_;%3E+AI+agents+%26+developer+tools_;%3E+Open+to+freelance+gigs_" alt="Typing SVG" />
@@ -15,28 +15,29 @@
 
 <br/>
 
-## ▚ About me ・ 自己紹介
+## ▚ `// USER.PROFILE`
 
 ```yaml
 name: Mostafa
-role: Freelance software developer
-building: my own products, mostly in private repos ✧
-interests: [Cardano, Web3 tooling, AI agents, developer tools]
-status: ONLINE // open to new freelance gigs ▸
+handle: 0xmosta
+class: Freelance software developer
+current_job: building my own products (mostly private repos)
+implants: [Cardano, Web3 tooling, AI agents, developer tools]
+status: ONLINE // open to new freelance gigs
 ```
 
-## ▚ Tech stack ・ 技術
+## ▚ `// LOADOUT`
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,go,rust,python,react,nextjs,angular,nodejs,tailwind,postgres,docker,git,linux&perline=7&theme=dark" alt="tech stack" />
 </p>
 
-## ▚ Public projects ・ プロジェクト
+## ▚ `// PUBLIC.GIGS`
 
 - ⚡ [**cardano-multisig**](https://github.com/0xmosta/cardano-multisig)
 - ⚡ [**dis-snapshot**](https://github.com/0xmosta/dis-snapshot)
 
-## ▚ GitHub stats ・ 統計
+## ▚ `// SYS.STATS`
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=0xmosta&theme=radical" width="100%" />
@@ -53,6 +54,6 @@ status: ONLINE // open to new freelance gigs ▸
 
 <div align="center">
 
-<sub>▚▚ CONNECTION CLOSED // thanks for stopping by ・ 来てくれてありがとう ▚▚</sub>
+<sub>▚▚ CONNECTION CLOSED // thanks for jacking in ▚▚</sub>
 
 </div>
