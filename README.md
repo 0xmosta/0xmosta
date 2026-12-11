@@ -10,7 +10,7 @@
 
 <img src="https://img.shields.io/badge/%3E%3E_STATUS-ONLINE-fcee0a?style=for-the-badge&labelColor=0d0221" alt="status" />
 <img src="https://img.shields.io/badge/%3E%3E_GIGS-AVAILABLE-ff003c?style=for-the-badge&labelColor=0d0221" alt="gigs" />
-<a href="https://github.com/0xmosta?tab=followers"><img src="https://img.shields.io/github/followers/0xmosta?style=for-the-badge&color=00f0ff&label=%3E%3E+followers" alt="followers" /></a>
+<a href="https://github.com/0xmosta?tab=followers"><img src="https://img.shields.io/github/followers/0xmosta?style=for-the-badge&color=00f0ff&labelColor=0d0221&label=%3E%3E+followers" alt="followers" /></a>
 
 </div>
 
